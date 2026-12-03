@@ -1,0 +1,1 @@
+Ouvrir index.html dans un navigateur. Pour GitHub Pages, déposer index.html à la racine du dépôt et activer Pages. Le site est autonome. Les certificats et supports ne sont pas fournis. Les références proviennent du CV et ne sont pas vérifiées extérieurement.
